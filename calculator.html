@@ -1,0 +1,91 @@
+<!-- Сайт розроблено студентом Артемом Шведою, група ФТБ 4-9 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Калькулятор страхового поліса ShieldCare.">
+  <title>Калькулятор поліса — ShieldCare</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="calculator">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">ShieldCare</a>
+      <button class="nav-toggle" aria-label="Відкрити меню">☰</button>
+      <nav class="site-nav">
+        <a href="index.html">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="calculator.html">Калькулятор</a>
+        <a href="about.html">Про компанію</a>
+        <a href="contacts.html">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero small-hero">
+      <div class="container">
+        <p class="eyebrow">Онлайн-розрахунок</p>
+        <h1>Калькулятор страхового платежу</h1>
+        <p>Оберіть тип страхування, термін і суму покриття, щоб отримати орієнтовну вартість поліса.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container calc-layout">
+        <form id="policy-form" class="card form-card" novalidate>
+          <div class="form-grid">
+            <div>
+              <label for="insuranceType">Тип страхування</label>
+              <select id="insuranceType" name="insuranceType" required>
+                <option value="">Оберіть варіант</option>
+                <option value="auto">Автострахування</option>
+                <option value="medical">Медичне страхування</option>
+                <option value="travel">Туристичне страхування</option>
+                <option value="property">Майнове страхування</option>
+              </select>
+            </div>
+            <div>
+              <label for="term">Термін страхування</label>
+              <select id="term" name="term" required>
+                <option value="">Оберіть термін</option>
+                <option value="3">3 місяці</option>
+                <option value="6">6 місяців</option>
+                <option value="12">12 місяців</option>
+              </select>
+            </div>
+            <div>
+              <label for="coverage">Сума покриття, грн</label>
+              <input id="coverage" name="coverage" type="number" min="10000" step="1000" placeholder="Наприклад, 200000" required>
+            </div>
+          </div>
+
+          <fieldset class="options-group">
+            <legend>Додаткові опції</legend>
+            <label><input type="checkbox" name="extras" value="fast"> Швидке врегулювання</label>
+            <label><input type="checkbox" name="extras" value="extended"> Розширене покриття</label>
+            <label><input type="checkbox" name="extras" value="support"> Підтримка 24/7</label>
+          </fieldset>
+
+          <button class="btn btn-primary" type="submit">Розрахувати</button>
+          <p id="calc-message" class="form-message" aria-live="polite"></p>
+        </form>
+
+        <div id="calc-result" class="card result-card">
+          <h2>Результат розрахунку</h2>
+          <p>Заповніть форму, щоб побачити орієнтовну вартість поліса.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>Сайт розробленно Артемом Шведою, 2026, <a href="mailto:a.shveda_frhtb_9_22_b_d@knute.edu.ua">a.shveda_frhtb_9_22_b_d@knute.edu.ua</a>, <a href="tel:+380631086086">+380631086086</a></p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

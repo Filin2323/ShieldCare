@@ -1,0 +1,70 @@
+<!-- Сайт розроблено студентом Артемом Шведою, група ФТБ 4-9 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контакти страхової компанії ShieldCare.">
+  <title>Контакти — ShieldCare</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contacts">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">ShieldCare</a>
+      <button class="nav-toggle" aria-label="Відкрити меню">☰</button>
+      <nav class="site-nav">
+        <a href="index.html">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="calculator.html">Калькулятор</a>
+        <a href="about.html">Про компанію</a>
+        <a href="contacts.html">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero small-hero">
+      <div class="container">
+        <p class="eyebrow">Зв'язок із компанією</p>
+        <h1>Контакти ShieldCare</h1>
+        <p>Звертайтеся за консультацією щодо програм страхування, умов співпраці та розрахунку поліса.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid grid-2">
+        <div class="card">
+          <h2>Контактна інформація</h2>
+          <p><strong>Адреса:</strong> м. Київ, вул. Січових Стрільців, 24</p>
+          <p><strong>Телефон:</strong> <a href="tel:+380442000101">+38 (044) 200-01-01</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@shieldcare.ua">info@shieldcare.ua</a></p>
+          <p><strong>Графік роботи:</strong> Пн–Пт: 09:00–18:00, Сб: 10:00–15:00</p>
+        </div>
+        <form id="contact-form" class="card form-card" novalidate>
+          <h2>Зворотний зв'язок</h2>
+          <label for="name">Ім'я</label>
+          <input id="name" name="name" type="text" placeholder="Ваше ім'я" required>
+
+          <label for="phone">Телефон</label>
+          <input id="phone" name="phone" type="tel" placeholder="+380..." required>
+
+          <label for="message">Повідомлення</label>
+          <textarea id="message" name="message" rows="5" placeholder="Коротко опишіть ваш запит" required></textarea>
+
+          <button class="btn btn-primary" type="submit">Надіслати заявку</button>
+          <p id="contact-message" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>Сайт розробленно Артемом Шведою, 2026, <a href="mailto:a.shveda_frhtb_9_22_b_d@knute.edu.ua">a.shveda_frhtb_9_22_b_d@knute.edu.ua</a>, <a href="tel:+380631086086">+380631086086</a></p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
